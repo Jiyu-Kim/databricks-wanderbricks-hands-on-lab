@@ -108,6 +108,104 @@ overrides it. **This repository is public**:
 only commit anonymized data descriptions and fictional company names. For a customer-specific
 workshop, use a private fork.
 
+## Page index
+
+Every page published on the GitHub Pages site, one list per branch. Each list follows that
+branch's navigation order.
+
+### Reference lab
+
+Branch `main`, site [/eng/](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/).
+
+- [Wanderbricks Hands-on Lab](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/)
+- [Introduction](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/00-introduction/)
+  - [Prerequisites](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/00-introduction/prerequisites/)
+  - [Wanderbricks Scenario & Personas](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/00-introduction/scenario/)
+- [1) Build a Lakeflow Pipeline](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/01-lakeflow-pipeline/)
+  - [1.1) Bronze: Ingest Source Data](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/01-lakeflow-pipeline/1-1-bronze/)
+  - [1.2) Silver & Gold: Cleanse and Customer 360](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/01-lakeflow-pipeline/1-2-silver-gold/)
+  - [1.3) Run the Pipeline and Check Results](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/01-lakeflow-pipeline/1-3-run/)
+  - [1.4) (Optional) Genie Code and Visual Data Prep](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/01-lakeflow-pipeline/1-4-optional-genie-code-vdp/)
+- [2) Build an AI/BI Dashboard](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/02-aibi-dashboard/)
+  - [2.1) Create the Dataset and Tabs](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/02-aibi-dashboard/2-1-dataset/)
+  - [2.2) Build Core Widgets](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/02-aibi-dashboard/2-2-widgets/)
+  - [2.3) Build with Genie Code](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/02-aibi-dashboard/2-3-genie-code/)
+- [3) Build Unity Catalog Semantics](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/03-uc-semantics/)
+  - [3.1) Metric View: Bookings](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/03-uc-semantics/3-1-mv-bookings/)
+  - [3.2) Metric View: Reviews](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/03-uc-semantics/3-2-mv-reviews/)
+  - [3.3) Create and Link a Domain](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/03-uc-semantics/3-3-domain/)
+- [4) Build and Improve a Genie Agent](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/04-genie-agent/)
+  - [4.1) Create a Genie Agent](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/04-genie-agent/4-1-create/)
+  - [4.2) Monitoring: Collect Business Feedback](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/04-genie-agent/4-2-monitoring/)
+  - [4.3) Benchmark: Evaluate Accuracy](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/04-genie-agent/4-3-benchmark/)
+  - [4.4) Improve: Update Metric View and Create Pages](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/04-genie-agent/4-4-improve/)
+  - [4.5) (Optional) Analyze Documents with Volumes](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/04-genie-agent/4-5-volumes/)
+- [5) Ask with Genie One](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/05-genie-one/)
+- [Wrap-up](https://alongjohnson.github.io/databricks-template-hands-on-lab/eng/99-wrap-up/)
+
+### Track 1: Create a Genie Agent and serve it as an MCP
+
+Branch `genie_agent`, site [/genie_agent/eng/](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/).
+
+- [Track 1: Genie Agent as MCP](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/)
+- [Introduction](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/00-introduction/)
+  - [Prerequisites](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/00-introduction/prerequisites/)
+  - [Wanderbricks Scenario & Personas](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/00-introduction/scenario/)
+- [1) Build a Lakeflow Pipeline](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/01-lakeflow-pipeline/)
+  - [1.1) Bronze: Ingest Source Data](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/01-lakeflow-pipeline/1-1-bronze/)
+  - [1.2) Silver & Gold: Cleanse and Customer 360](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/01-lakeflow-pipeline/1-2-silver-gold/)
+  - [1.3) Run the Pipeline and Check Results](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/01-lakeflow-pipeline/1-3-run/)
+  - [1.4) (Optional) Genie Code and Visual Data Prep](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/01-lakeflow-pipeline/1-4-optional-genie-code-vdp/)
+- [2) Build Unity Catalog Semantics](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/03-uc-semantics/)
+  - [2.1) Metric View: Bookings](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/03-uc-semantics/3-1-mv-bookings/)
+  - [2.2) Metric View: Reviews](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/03-uc-semantics/3-2-mv-reviews/)
+  - [2.3) Create and Link a Domain](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/03-uc-semantics/3-3-domain/)
+- [3) Build and Improve a Genie Agent](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/04-genie-agent/)
+  - [3.1) Create a Genie Agent](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/04-genie-agent/4-1-create/)
+  - [3.2) Monitoring: Collect Business Feedback](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/04-genie-agent/4-2-monitoring/)
+  - [3.3) Benchmark: Evaluate Accuracy](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/04-genie-agent/4-3-benchmark/)
+  - [3.4) Improve: Update Metric View and Create Pages](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/04-genie-agent/4-4-improve/)
+  - [3.5) (Optional) Analyze Documents with Volumes](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/04-genie-agent/4-5-volumes/)
+- [4) Serve Your Genie Agent as an MCP](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/06-mcp/)
+  - [4.1) Get Access and the Server URLs](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/06-mcp/6-1-access/)
+  - [4.2) Connect a Coding Agent](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/06-mcp/6-2-coding-agent/)
+  - [4.3) Call Genie from Your Product Agent](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/06-mcp/6-3-product-agent/)
+  - [4.4) Govern and Observe in Unity Gateway](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/06-mcp/6-4-govern/)
+- [5) Bring Your Own Data](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/07-byod/)
+- [Wrap-up](https://alongjohnson.github.io/databricks-template-hands-on-lab/genie_agent/eng/99-wrap-up/)
+
+### Track 2: Move your agentic system onto Databricks and apply enterprise governance
+
+Branch `agent_bricks`, site [/agent_bricks/eng/](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/).
+
+- [Home](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/)
+- [Introduction](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/00-introduction/)
+  - [Scenario: Wanda](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/00-introduction/scenario/)
+  - [Prerequisites](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/00-introduction/prerequisites/)
+- [1) Run the Agent You Have Today](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/01-external-agent/)
+- [2) Govern Model Calls with Unity Gateway](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/02-unity-gateway/)
+- [3) Trace with MLflow into Unity Catalog](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/03-tracing/)
+- [4) Move the Agent onto Agent Runtime](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/04-agent-runtime/)
+  - [4.1) Governed Tools as UC Functions](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/04-agent-runtime/4-1-uc-functions/)
+  - [4.2) Port the Agent with Agent Bricks](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/04-agent-runtime/4-2-port/)
+  - [4.3) Run Locally and Approve Actions](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/04-agent-runtime/4-3-run-local/)
+  - [4.4) Deploy and Trace](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/04-agent-runtime/4-4-deploy/)
+- [5) Evaluate and Gate Releases](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/05-evaluate/)
+- [6) Human Review and Monitoring](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/06-review-monitor/)
+- [7) (Optional) Train and Serve a Model](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/07-train-serve/)
+- [Wrap-up: Your Governance Evidence](https://alongjohnson.github.io/databricks-template-hands-on-lab/agent_bricks/eng/99-wrap-up/)
+
+### Day 2 hands-on build: AI-assisted setup and first data
+
+Branch `day2_build`, site [/day2_build/eng/](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/). Prompt-driven setup day that ends by routing to Track 1 or Track 2. Links go live once the `day2_build` branch is added to the Pages workflow.
+
+- [Home](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/)
+- [1) Prerequisites](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/01-prerequisites/)
+- [2) Set Up Your Dev Environment](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/02-dev-environment/)
+- [3) Install Databricks Skills](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/03-skills/)
+- [4) Ingest Your First Data](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/04-ingest/)
+- [5) Choose Your Track](https://alongjohnson.github.io/databricks-template-hands-on-lab/day2_build/eng/05-choose-track/)
+
 ## Credits
 
 Content, structure and screenshots of the reference workshop: [Jiyu Kim's Wanderbricks Hands-on Lab](https://github.com/Jiyu-Kim/databricks-wanderbricks-hands-on-lab).
